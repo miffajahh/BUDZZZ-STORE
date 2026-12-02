@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BUDZZZ STORE - Top Up Diamond & WDP Mobile Legends Resmi</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Google Font: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              50: '#f0f4f9',
+              100: '#dde6f2',
+              200: '#bfd2e6',
+              300: '#94b5d6',
+              400: '#6392c2',
+              500: '#4175ac',
+              600: '#2f5b8f',
+              700: '#274974',
+              800: '#1b3454',
+              900: '#0f2137',
+              950: '#091322',
+            },
+            accent: {
+              gold: '#fbbf24',
+              blue: '#2563eb'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @keyframes pulseGlow {
+      0%, 100% { filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.5)); transform: scale(1); }
+      50% { filter: drop-shadow(0 0 18px rgba(56, 189, 248, 0.95)); transform: scale(1.04); }
+    }
+    .anim-diamond-glow { animation: pulseGlow 2.4s infinite ease-in-out; }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .anim-float { animation: floatSlow 3.5s infinite ease-in-out; }
+
+    @keyframes orbitSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .anim-orbit { animation: orbitSpin 14s linear infinite; }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col selection:bg-navy-950 selection:text-amber-400">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-navy-950/95 backdrop-blur-md border-b border-navy-800 text-white shadow-lg transition-all">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-2 sm:gap-4">
+        
+        <!-- LOGO BRAND -->
+        <a href="#" class="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-navy-950 flex items-center justify-center font-black text-lg sm:text-xl shadow-md shadow-amber-500/20 group-hover:scale-105 transition">
+            <i data-lucide="gem" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="text-base sm:text-xl font-black tracking-tight text-white">BUDZZZ <span class="text-amber-400">STORE</span></span>
+            </div>
+            <span class="text-[10px] sm:text-[11px] text-slate-400 block leading-none font-medium mt-0.5">Top Up MLBB Cepat & Legal 100%</span>
+          </div>
+        </a>
+
+        <!-- Desktop & Tablet Search Bar -->
+        <div class="hidden md:flex flex-1 max-w-md lg:max-w-lg relative mx-2">
+          <input 
+            type="text" 
+            id="searchInput" 
+            placeholder="Cari nominal diamond (contoh: 85, 258, WDP, 1045)..." 
+            class="w-full bg-navy-900 border border-navy-700 rounded-full pl-10 pr-10 py-2 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:bg-navy-800 focus:ring-2 focus:ring-amber-400 focus:border-amber-400 transition"
+          >
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+          <button id="clearSearchBtn" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Action Buttons: Wishlist & Cart -->
+        <div class="flex items-center gap-1.5 sm:gap-3">
+          <a href="https://wa.me/6285129880928" target="_blank" class="hidden lg:flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300 bg-emerald-950/60 border border-emerald-800/70 px-3 py-2 rounded-full transition">
+            <i data-lucide="headphones" class="w-3.5 h-3.5"></i>
+            <span>CS: 0851-2988-0928</span>
+          </a>
+
+          <button id="wishlistToggleBtn" class="p-2 sm:p-2.5 text-slate-300 hover:text-rose-400 hover:bg-navy-900 rounded-full transition relative flex items-center justify-center border border-transparent hover:border-navy-700" title="Favorit">
+            <i data-lucide="heart" class="w-5 h-5"></i>
+            <span id="wishlistBadge" class="hidden absolute -top-1 -right-1 bg-rose-600 text-white text-[10px] font-bold w-4 h-4 sm:w-5 sm:h-5 rounded-full flex items-center justify-center border-2 border-navy-950 shadow">0</span>
+          </button>
+
+          <button id="cartToggleBtn" class="relative flex items-center gap-1.5 sm:gap-2.5 bg-amber-400 hover:bg-amber-300 text-navy-950 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-full shadow-md shadow-amber-400/20 active:scale-95 transition-all font-extrabold">
+            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+            <span class="hidden sm:inline text-xs uppercase tracking-wider">Keranjang</span>
+            <span id="cartBadge" class="bg-navy-950 text-white font-extrabold text-[11px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full ml-0.5">0</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Mobile Search Input Bar -->
+      <div class="md:hidden pb-3 pt-1">
+        <div class="relative">
+          <input 
+            type="text" 
+            id="searchInputMobile" 
+            placeholder="Cari nominal diamond atau WDP..." 
+            class="w-full bg-navy-900 border border-navy-700 rounded-full pl-9 pr-4 py-2 text-xs text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-400"
+          >
+          <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-navy-950 text-white py-10 sm:py-14 lg:py-16 border-b border-navy-800">
+      <div class="absolute inset-0 bg-[radial-gradient(#1e3a8a_1px,transparent_1px)] [background-size:18px_18px] opacity-30"></div>
+      <div class="absolute -right-20 -top-20 w-80 h-80 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -left-20 bottom-0 w-72 h-72 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          
+          <div class="lg:col-span-6 xl:col-span-7 space-y-4 sm:space-y-5 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy-900 border border-navy-700 text-[11px] sm:text-xs font-semibold text-amber-300">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              Open 24 Jam • Proses Kilat 1–5 Menit
+            </div>
+            
+            <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
+              Top Up Diamond & WDP <br class="hidden sm:inline">
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-400 to-sky-400">
+                BUDZZZ STORE
+              </span>
+            </h1>
+            
+            <p class="text-slate-300 text-xs sm:text-sm md:text-base max-w-xl mx-auto lg:mx-0 font-normal leading-relaxed">
+              Isi Diamond Mobile Legends dan Weekly Diamond Pass (WDP) harga bersahabat, resmi, dan aman cukup dengan User ID & Zone ID saja tanpa perlu login akun.
+            </p>
+
+            <div class="pt-2 flex flex-wrap justify-center lg:justify-start items-center gap-3 sm:gap-4">
+              <a href="#productSection" class="w-full sm:w-auto text-center px-6 sm:px-7 py-3 sm:py-3.5 bg-amber-400 text-navy-950 hover:bg-amber-300 rounded-full font-extrabold text-xs uppercase tracking-wider shadow-lg shadow-amber-400/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                <span>Pilih Nominal Diamond</span>
+                <i data-lucide="arrow-down" class="w-4 h-4"></i>
+              </a>
+
+              <div class="flex items-center justify-center gap-3 text-[11px] sm:text-xs text-slate-300 font-medium py-2 px-3 sm:px-4 border border-navy-800 rounded-full bg-navy-900/70">
+                <span class="flex items-center gap-1"><i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i> Legal 100%</span>
+                <span>•</span>
+                <span class="flex items-center gap-1"><i data-lucide="zap" class="w-3.5 h-3.5 text-amber-400"></i> Via ID + Server</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Promo Card -->
+          <div class="lg:col-span-6 xl:col-span-5 flex justify-center w-full mt-2 lg:mt-0">
+            <div class="w-full max-w-md bg-navy-900/95 backdrop-blur border border-navy-700 rounded-3xl p-4 sm:p-6 shadow-2xl relative overflow-hidden flex flex-col justify-between h-[310px] sm:h-[350px]">
+              
+              <div class="flex items-center justify-between border-b border-navy-800 pb-2.5 sm:pb-3">
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-amber-400 animate-ping"></span>
+                  <span id="sceneTitle" class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-amber-300 font-mono">
+                    1. PROMO WEEKLY DIAMOND PASS
+                  </span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <button onclick="goToScene(0)" id="dot-0" class="w-2.5 h-2.5 rounded-full bg-amber-400 transition-all"></button>
+                  <button onclick="goToScene(1)" id="dot-1" class="w-2.5 h-2.5 rounded-full bg-navy-700 hover:bg-slate-400 transition-all"></button>
+                  <button onclick="goToScene(2)" id="dot-2" class="w-2.5 h-2.5 rounded-full bg-navy-700 hover:bg-slate-400 transition-all"></button>
+                </div>
+              </div>
+
+              <div class="relative flex-1 flex items-center justify-center my-2 sm:my-3 overflow-hidden">
+                <!-- Scene 0: Promo WDP -->
+                <div id="scene-0" class="scene-item w-full h-full flex flex-col items-center justify-center transition-all duration-500 opacity-100">
+                  <div class="grid grid-cols-3 gap-2 sm:gap-3 w-full text-center">
+                    <div class="bg-navy-950/90 p-2.5 sm:p-3 rounded-2xl border border-sky-500/40 flex flex-col items-center justify-center">
+                      <i data-lucide="crown" class="w-8 h-8 text-sky-400 anim-diamond-glow mb-1.5"></i>
+                      <span class="text-[10px] font-bold text-slate-300">WDP 1x</span>
+                      <span class="text-xs sm:text-sm font-black text-amber-400 mt-0.5">Rp30.500</span>
+                    </div>
+
+                    <div class="bg-navy-950/90 p-2.5 sm:p-3 rounded-2xl border border-amber-400/60 flex flex-col items-center justify-center shadow-lg shadow-amber-400/10">
+                      <i data-lucide="crown" class="w-8 h-8 text-amber-400 anim-diamond-glow mb-1.5"></i>
+                      <span class="text-[10px] font-bold text-slate-300">WDP 2x</span>
+                      <span class="text-xs sm:text-sm font-black text-amber-400 mt-0.5">Rp64.100</span>
+                    </div>
+
+                    <div class="bg-navy-950/90 p-2.5 sm:p-3 rounded-2xl border border-purple-500/40 flex flex-col items-center justify-center">
+                      <i data-lucide="crown" class="w-8 h-8 text-purple-400 anim-diamond-glow mb-1.5"></i>
+                      <span class="text-[10px] font-bold text-slate-300">WDP 3x</span>
+                      <span class="text-xs sm:text-sm font-black text-amber-400 mt-0.5">Rp96.700</span>
+                    </div>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-3 text-center">Batas maksimal penumpukan WDP adalah 10x / 70 hari.</p>
+                </div>
+
+                <!-- Scene 1: Cara Order -->
+                <div id="scene-1" class="scene-item w-full h-full flex flex-col items-center justify-center transition-all duration-500 opacity-0 hidden">
+                  <div class="w-full space-y-2.5 text-left px-2">
+                    <div class="flex items-center gap-3 bg-navy-950/80 p-2.5 rounded-xl border border-navy-800">
+                      <span class="w-6 h-6 rounded-full bg-amber-400 text-navy-950 font-black text-xs flex items-center justify-center flex-shrink-0">1</span>
+                      <span class="text-xs text-slate-200">Pilih nominal Diamond atau paket WDP</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-navy-950/80 p-2.5 rounded-xl border border-navy-800">
+                      <span class="w-6 h-6 rounded-full bg-amber-400 text-navy-950 font-black text-xs flex items-center justify-center flex-shrink-0">2</span>
+                      <span class="text-xs text-slate-200">Masukkan <strong>User ID & Server ID</strong> MLBB</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-navy-950/80 p-2.5 rounded-xl border border-navy-800">
+                      <span class="w-6 h-6 rounded-full bg-amber-400 text-navy-950 font-black text-xs flex items-center justify-center flex-shrink-0">3</span>
+                      <span class="text-xs text-slate-200">Scan QRIS & Diamond langsung masuk akun!</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Scene 2: Brand -->
+                <div id="scene-2" class="scene-item w-full h-full flex flex-col items-center justify-center transition-all duration-500 opacity-0 hidden">
+                  <div class="relative w-full max-w-xs h-36 flex flex-col items-center justify-center text-center">
+                    <div class="absolute w-32 h-32 rounded-full border border-dashed border-amber-400/40 anim-orbit pointer-events-none"></div>
+                    <div class="relative z-10 space-y-1">
+                      <span class="text-[10px] font-black uppercase tracking-widest text-amber-300">TRUSTED TOP UP STORE</span>
+                      <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-white">
+                        BUDZZZ <span class="text-amber-400">STORE</span>
+                      </h2>
+                      <p class="text-[11px] text-slate-400">WA Admin: 0851-2988-0928</p>
+                      <div class="pt-2 flex items-center justify-center gap-2">
+                        <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-[10px] text-emerald-300 font-bold">AMAN & ANTI MINUS</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-2 border-t border-navy-800 flex items-center justify-between text-[10px] sm:text-[11px] text-slate-400">
+                <button onclick="prevScene()" class="p-1 hover:text-white flex items-center gap-1 transition">
+                  <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
+                  <span>Prev</span>
+                </button>
+                <span class="text-[10px] font-mono text-slate-400">BUDZZZ STORE MLBB</span>
+                <button onclick="nextScene()" class="p-1 hover:text-white flex items-center gap-1 transition">
+                  <span>Next</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="productSection" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div class="flex items-center gap-2 overflow-x-auto pb-3 pt-1 no-scrollbar border-b border-slate-200" id="categoryTabs"></div>
+
+      <div class="mt-5 sm:mt-6 flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-4 bg-white p-3.5 sm:p-4 rounded-2xl border border-slate-200 shadow-sm">
+        <div class="flex items-center gap-2 sm:gap-3 flex-wrap text-xs sm:text-sm text-slate-600">
+          <span class="font-bold text-navy-950 flex items-center gap-1.5 text-[11px] sm:text-xs uppercase tracking-wider">
+            <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-navy-900"></i>
+            Filter Harga:
+          </span>
+          
+          <select id="priceFilter" class="bg-slate-50 border border-slate-300 rounded-xl px-2.5 py-1.5 text-[11px] sm:text-xs font-semibold text-navy-950 focus:outline-none focus:ring-2 focus:ring-navy-900">
+            <option value="all">Semua Harga</option>
+            <option value="under50">Di bawah Rp 50.000</option>
+            <option value="50to200">Rp 50.000 - Rp 200.000</option>
+            <option value="200to500">Rp 200.000 - Rp 500.000</option>
+            <option value="above500">Di atas Rp 500.000</option>
+          </select>
+
+          <button id="filterPopularOnly" class="border border-slate-200 hover:border-navy-900 hover:bg-slate-50 px-2.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-semibold transition flex items-center gap-1">
+            <i data-lucide="flame" class="w-3.5 h-3.5 text-amber-500"></i> Rekomendasi Event
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between md:justify-end gap-3 text-xs sm:text-sm pt-2 md:pt-0 border-t md:border-t-0 border-slate-100">
+          <span id="productCount" class="text-[11px] sm:text-xs text-slate-500 font-medium">Menampilkan item</span>
+          <div class="flex items-center gap-1.5">
+            <label for="sortSelect" class="text-[11px] sm:text-xs text-slate-500 font-semibold">Urutkan:</label>
+            <select id="sortSelect" class="bg-slate-50 border border-slate-300 rounded-xl px-2.5 py-1.5 text-[11px] sm:text-xs font-bold text-navy-950 focus:outline-none focus:ring-2 focus:ring-navy-900">
+              <option value="default">Default (Terkecil)</option>
+              <option value="price-asc">Harga: Termurah</option>
+              <option value="price-desc">Harga: Termahal</option>
+              <option value="popular">Terlaris</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="productGrid" class="mt-6 sm:mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-5"></div>
+
+      <div id="emptyState" class="hidden py-16 text-center">
+        <div class="w-14 h-14 mx-auto bg-slate-100 rounded-2xl flex items-center justify-center text-slate-400 mb-3 border border-slate-200">
+          <i data-lucide="search-x" class="w-7 h-7"></i>
+        </div>
+        <h3 class="text-sm sm:text-base font-bold text-navy-950">Nominal Tidak Ditemukan</h3>
+        <p class="text-xs text-slate-500 mt-1 max-w-sm mx-auto px-4">Coba cari angka diamond lain atau reset filter yang aktif.</p>
+        <button onclick="resetFilters()" class="mt-4 px-4 py-2 bg-navy-950 text-white rounded-xl text-xs font-bold hover:bg-navy-900 transition">
+          Reset Filter
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Drawer Component -->
+  <div id="cartDrawerBackdrop" class="fixed inset-0 bg-navy-950/60 backdrop-blur-sm z-50 transition-opacity duration-300 opacity-0 pointer-events-none"></div>
+  <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full sm:w-[420px] md:w-[460px] bg-white z-50 shadow-2xl flex flex-col transform translate-x-full transition-transform duration-300 ease-in-out">
+    <div class="px-4 sm:px-6 py-4 sm:py-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-navy-950 text-amber-400 flex items-center justify-center shadow-sm">
+          <i data-lucide="shopping-bag" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+        </div>
+        <div>
+          <h3 class="font-bold text-navy-950 text-sm sm:text-base">Keranjang Top Up</h3>
+          <p id="drawerCartCount" class="text-[11px] sm:text-xs text-slate-500">0 item dipilih</p>
+        </div>
+      </div>
+      <button id="closeCartBtn" class="p-2 rounded-xl text-slate-400 hover:text-navy-950 hover:bg-slate-200/60 transition"><i data-lucide="x" class="w-5 h-5"></i></button>
+    </div>
+
+    <div id="cartItemsList" class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-3 sm:space-y-4"></div>
+
+    <div class="border-t border-slate-200 p-4 sm:p-6 bg-slate-50 space-y-3 sm:space-y-4">
+      <div class="space-y-1.5 sm:space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-200">
+        <div class="flex justify-between">
+          <span>Subtotal</span>
+          <span id="summarySubtotal" class="font-bold text-navy-950">Rp 0</span>
+        </div>
+        <div class="flex justify-between text-emerald-600 font-semibold">
+          <span>Biaya Admin</span>
+          <span>Gratis (Rp 0)</span>
+        </div>
+        <div class="flex justify-between text-sm sm:text-base font-extrabold text-navy-950 pt-1.5 border-t border-slate-200">
+          <span>Total Pembayaran</span>
+          <span id="summaryGrandTotal" class="text-navy-950 text-base sm:text-lg">Rp 0</span>
+        </div>
+      </div>
+
+      <button id="checkoutBtn" class="w-full py-3 sm:py-3.5 bg-navy-950 hover:bg-navy-900 text-white rounded-2xl font-bold text-xs uppercase tracking-wider shadow-lg shadow-navy-950/20 active:scale-[0.98] transition flex items-center justify-center gap-2 disabled:opacity-50 disabled:pointer-events-none">
+        <span>Isi ID Akun & Bayar</span>
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal (Data Akun MLBB) -->
+  <div id="checkoutModal" class="fixed inset-0 bg-navy-950/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div class="bg-white w-full max-w-xl rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
+      
+      <div class="p-4 sm:p-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-navy-950 text-amber-400 flex items-center justify-center">
+            <i data-lucide="gamepad-2" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-navy-950 text-sm sm:text-base">Data Akun Mobile Legends</h3>
+            <p class="text-[10px] sm:text-[11px] text-slate-500">Pastikan User ID & Zone ID sudah benar</p>
+          </div>
+        </div>
+        <button id="closeCheckoutBtn" class="p-1.5 rounded-lg text-slate-400 hover:text-navy-950">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-4 sm:p-6 overflow-y-auto space-y-4 sm:space-y-5 flex-1">
+        <!-- Form ID MLBB -->
+        <div class="bg-navy-50/70 border border-navy-200 rounded-2xl p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-extrabold uppercase tracking-wider text-navy-950 flex items-center gap-1.5">
+              <i data-lucide="user-check" class="w-4 h-4 text-blue-600"></i> Target Pengisian Diamond
+            </h4>
+            <span class="text-[10px] text-slate-500 font-medium">Contoh: 12345678 (2024)</span>
+          </div>
+
+          <div class="grid grid-cols-12 gap-2.5">
+            <div class="col-span-7 sm:col-span-8">
+              <label class="block text-[11px] font-bold text-navy-950 mb-1">User ID MLBB <span class="text-rose-500">*</span></label>
+              <input type="number" id="mlUserId" placeholder="Contoh: 123456789" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-navy-950 focus:ring-2 focus:ring-navy-900 focus:outline-none">
+            </div>
+            <div class="col-span-5 sm:col-span-4">
+              <label class="block text-[11px] font-bold text-navy-950 mb-1">Server / Zone ID <span class="text-rose-500">*</span></label>
+              <input type="number" id="mlZoneId" placeholder="Contoh: 2145" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-navy-950 focus:ring-2 focus:ring-navy-900 focus:outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold text-navy-950 mb-1">Nickname In-Game (Opsional untuk validasi)</label>
+            <input type="text" id="mlNickname" placeholder="Contoh: BUDZZZ" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-xs text-navy-950 focus:ring-2 focus:ring-navy-900 focus:outline-none">
+          </div>
+        </div>
+
+        <!-- Informasi Kontak Pembeli -->
+        <div>
+          <h4 class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Kontak Pembeli</h4>
+          <div>
+            <label class="block text-[11px] sm:text-xs font-bold text-navy-950 mb-1">Nomor WhatsApp Aktif <span class="text-rose-500">*</span></label>
+            <input type="tel" id="custPhone" placeholder="08xxxxxxxxxx" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs focus:ring-2 focus:ring-navy-900 focus:outline-none">
+            <p class="text-[10px] text-slate-400 mt-1">Digunakan untuk mengirim notifikasi status pengisian diamond.</p>
+          </div>
+        </div>
+
+        <!-- Metode Pembayaran -->
+        <div>
+          <h4 class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Metode Pembayaran</h4>
+          <label class="flex items-center justify-between border-2 border-navy-950 bg-navy-50/70 p-3 rounded-2xl cursor-pointer">
+            <div class="flex items-center gap-3">
+              <input type="radio" name="paymentMethod" value="QRIS" checked class="text-navy-950">
+              <div>
+                <p class="text-xs font-bold text-navy-950">QRIS Instan (All E-Wallet & Mobile Banking)</p>
+                <p class="text-[10px] sm:text-[11px] text-slate-500">GoPay, DANA, OVO, ShopeePay, BCA, Mandiri, BRI</p>
+              </div>
+            </div>
+            <span class="px-2 py-0.5 bg-emerald-100 text-emerald-800 text-[9px] sm:text-[10px] font-bold rounded-full">Otomatis</span>
+          </label>
+        </div>
+
+        <!-- Ringkasan -->
+        <div class="bg-slate-50 p-3.5 sm:p-4 rounded-2xl border border-slate-200 text-xs space-y-1.5">
+          <div class="flex justify-between text-slate-600">
+            <span>Subtotal Item:</span>
+            <span id="coSubtotal" class="font-bold text-navy-950">Rp 0</span>
+          </div>
+          <div class="flex justify-between text-slate-600">
+            <span>Biaya Layanan:</span>
+            <span class="font-bold text-emerald-600">Gratis</span>
+          </div>
+          <div class="flex justify-between text-sm sm:text-base font-black text-navy-950 pt-2 border-t border-slate-200">
+            <span>Total Bayar:</span>
+            <span id="coGrandTotal" class="text-navy-950 text-base">Rp 0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-4 sm:p-5 border-t border-slate-200 bg-white">
+        <button id="confirmOrderBtn" class="w-full py-3 sm:py-3.5 bg-navy-950 hover:bg-navy-900 text-white rounded-2xl font-bold text-xs uppercase tracking-wider shadow-lg shadow-navy-950/20 active:scale-[0.98] transition flex items-center justify-center gap-2">
+          <i data-lucide="qr-code" class="w-4 h-4 text-amber-400"></i>
+          <span>Lanjut Pembayaran QRIS</span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MODAL PEMBAYARAN QRIS & UPLOAD BUKTI TRANSFER -->
+  <div id="qrisPaymentModal" class="fixed inset-0 bg-navy-950/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
+      
+      <div class="p-4 sm:p-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-navy-950 text-white flex items-center justify-center">
+            <i data-lucide="qr-code" class="w-4 h-4 text-amber-400"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-navy-950 text-sm sm:text-base">Pembayaran QRIS</h3>
+            <p class="text-[10px] sm:text-[11px] text-slate-500">Scan QRIS & lampirkan bukti transfer</p>
+          </div>
+        </div>
+        <button id="closeQrisModalBtn" class="p-1.5 rounded-lg text-slate-400 hover:text-navy-950">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-4 text-center">
+        <div class="bg-navy-50/70 border border-navy-100 rounded-2xl p-3.5">
+          <span class="text-[11px] text-slate-500 uppercase tracking-wider font-semibold block">Total yang Harus Dibayar</span>
+          <span id="qrisTotalAmount" class="text-2xl font-black text-navy-950 block mt-0.5">Rp 0</span>
+          <span id="qrisOrderCode" class="text-[10px] font-mono text-slate-500 block mt-1">Invoice: #BDZ-0000</span>
+        </div>
+
+        <div class="flex flex-col items-center justify-center">
+          <div class="p-3 bg-white border-2 border-navy-950 rounded-2xl shadow-md inline-block relative max-w-[230px] w-full aspect-square flex items-center justify-center overflow-hidden">
+            <div id="qrisPlaceholder" class="flex flex-col items-center justify-center p-3 text-center">
+              <i data-lucide="qr-code" class="w-16 h-16 text-navy-950 mb-1"></i>
+              <span class="text-[11px] font-bold text-navy-950 font-mono">QRIS BUDZZZ STORE</span>
+            </div>
+            <img 
+              id="qrisImage"
+              src="qris.png" 
+              alt="QRIS BUDZZZ STORE" 
+              class="w-full h-full object-contain hidden"
+              onload="this.classList.remove('hidden'); document.getElementById('qrisPlaceholder').classList.add('hidden');"
+              onerror="this.classList.add('hidden'); document.getElementById('qrisPlaceholder').classList.remove('hidden');">
+          </div>
+          <p class="text-[11px] text-slate-500 mt-2">Scan kode QRIS di atas sesuai nominal tagihan.</p>
+        </div>
+
+        <div class="text-left pt-2 border-t border-slate-200">
+          <label class="block text-xs font-bold text-navy-950 mb-1.5 uppercase tracking-wider">
+            Unggah Bukti Transfer <span class="text-rose-500">*</span>
+          </label>
+          
+          <div class="relative border-2 border-dashed border-slate-300 hover:border-navy-900 rounded-2xl p-4 text-center cursor-pointer transition bg-slate-50 hover:bg-slate-100 group">
+            <input 
+              type="file" 
+              id="transferProofInput" 
+              accept="image/*" 
+              class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+            
+            <div id="uploadPrompt" class="space-y-1 flex flex-col items-center justify-center">
+              <div class="w-9 h-9 rounded-full bg-white shadow-sm flex items-center justify-center text-slate-500 group-hover:text-navy-950 transition">
+                <i data-lucide="upload-cloud" class="w-5 h-5"></i>
+              </div>
+              <p class="text-xs font-bold text-navy-950">Pilih foto bukti transfer / screenshot</p>
+              <p class="text-[10px] text-slate-400">JPG, PNG, WEBP (Maksimal 5MB)</p>
+            </div>
+
+            <div id="uploadPreviewContainer" class="hidden flex items-center gap-3 text-left">
+              <img id="uploadPreviewImg" src="" alt="Preview Bukti Transfer" class="w-14 h-14 object-cover rounded-xl border border-slate-300">
+              <div class="flex-1 min-w-0">
+                <p id="uploadFileName" class="text-xs font-bold text-navy-950 truncate">bukti-transfer.jpg</p>
+                <p class="text-[10px] text-emerald-600 font-semibold flex items-center gap-1 mt-0.5">
+                  <i data-lucide="check-circle" class="w-3 h-3"></i> Siap dikirim
+                </p>
+              </div>
+              <span class="text-[10px] text-navy-900 underline font-semibold">Ganti</span>
+            </div>
+          </div>
+          <p id="proofErrorText" class="text-[11px] font-bold text-rose-600 mt-1 hidden">Harap unggah bukti transfer terlebih dahulu.</p>
+        </div>
+      </div>
+
+      <div class="p-4 sm:p-5 border-t border-slate-200 bg-white">
+        <button id="submitQrisProofBtn" class="w-full py-3.5 bg-navy-950 hover:bg-navy-900 text-white rounded-2xl font-bold text-xs uppercase tracking-wider shadow-lg shadow-navy-950/20 active:scale-[0.98] transition flex items-center justify-center gap-2">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span>Konfirmasi & Proses Diamond</span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MODAL ANIMASI LOADING PROGRESS LINGKARAN 0-100% -->
+  <div id="loadingModal" class="fixed inset-0 bg-navy-950/85 backdrop-blur-md z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white w-full max-w-xs rounded-3xl p-6 text-center shadow-2xl flex flex-col items-center">
+      
+      <div class="relative w-28 h-28 flex items-center justify-center">
+        <svg class="w-full h-full -rotate-90 transform" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="42" stroke="#e2e8f0" stroke-width="8" fill="transparent"/>
+          <circle 
+            id="progressCircle" 
+            cx="50" 
+            cy="50" 
+            r="42" 
+            stroke="#091322" 
+            stroke-width="8" 
+            stroke-linecap="round" 
+            fill="transparent" 
+            stroke-dasharray="263.89" 
+            stroke-dashoffset="263.89" 
+            class="transition-all duration-75 ease-linear"/>
+        </svg>
+        
+        <div class="absolute inset-0 flex flex-col items-center justify-center">
+          <span id="progressText" class="text-2xl font-black text-navy-950 font-mono">0%</span>
+        </div>
+      </div>
+
+      <h4 class="text-sm font-bold text-navy-950 mt-4">Memproses Pesanan Anda...</h4>
+      <p class="text-[11px] text-slate-500 mt-1">Mengunggah bukti transfer & mencatat transaksi</p>
+    </div>
+  </div>
+
+  <!-- Success Modal -->
+  <div id="successModal" class="fixed inset-0 bg-navy-950/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl p-5 sm:p-6 text-center max-h-[92vh] overflow-y-auto">
+      <div class="w-12 h-12 sm:w-14 sm:h-14 bg-navy-950 text-white rounded-2xl mx-auto flex items-center justify-center mb-3 sm:mb-4 shadow-md">
+        <i data-lucide="check-check" class="w-6 h-6 sm:w-7 sm:h-7 text-amber-400"></i>
+      </div>
+      <h3 class="text-base sm:text-lg font-black text-navy-950">Pesanan Top Up Berhasil!</h3>
+      <p class="text-xs text-slate-500 mt-1">Bukti pembayaran Anda sudah tercatat. Klik tombol WhatsApp di bawah untuk mempercepat proses pengiriman diamond.</p>
+
+      <div class="my-4 sm:my-5 p-3.5 sm:p-4 bg-slate-50 border border-slate-200 rounded-2xl text-left text-xs space-y-2">
+        <div class="flex justify-between">
+          <span class="text-slate-500">Nomor Invoice:</span>
+          <span id="succOrderId" class="font-mono font-bold text-navy-950">#BDZ-1029</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-500">ID & Server MLBB:</span>
+          <span id="succMlAccount" class="font-bold text-navy-950">-</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-500">Item Dibeli:</span>
+          <span id="succItems" class="font-semibold text-navy-950 text-right max-w-[180px] truncate">-</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-500">Status Bukti:</span>
+          <span class="font-semibold text-emerald-600 flex items-center gap-1">
+            <i data-lucide="cloud-check" class="w-3.5 h-3.5"></i> Terkirim
+          </span>
+        </div>
+        <div class="flex justify-between border-t border-slate-200 pt-2 font-bold">
+          <span class="text-navy-950">Total Pembayaran:</span>
+          <span id="succTotal" class="text-navy-950">Rp 0</span>
+        </div>
+      </div>
+
+      <!-- Tombol Chat WA Admin -->
+      <div class="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-left space-y-2 mb-4">
+        <div class="flex items-center gap-2">
+          <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i>
+          <h4 class="text-xs font-bold text-emerald-950 uppercase tracking-wider">Konfirmasi ke Admin BUDZZZ STORE</h4>
+        </div>
+        <p class="text-[11px] text-emerald-800 leading-relaxed">
+          Kirim detail invoice ini ke WhatsApp Admin agar diamond langsung diproses ke akun Anda.
+        </p>
+        <a 
+          id="waConfirmBtn" 
+          href="#" 
+          target="_blank" 
+          class="w-full py-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition">
+          <i data-lucide="phone-call" class="w-4 h-4"></i>
+          <span>Chat WhatsApp Admin (0851-2988-0928)</span>
+        </a>
+      </div>
+
+      <button id="closeSuccessBtn" class="w-full py-3 bg-navy-950 hover:bg-navy-900 text-white rounded-2xl font-bold text-xs uppercase tracking-wider transition">
+        Selesai & Kembali
+      </button>
+    </div>
+  </div>
+
+  <!-- Wishlist Modal -->
+  <div id="wishlistModalBackdrop" class="fixed inset-0 bg-navy-950/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-white w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[85vh]">
+      <div class="p-4 sm:p-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-xl bg-navy-950 text-white flex items-center justify-center">
+            <i data-lucide="heart" class="w-4 h-4 text-rose-400"></i>
+          </div>
+          <h3 class="font-bold text-navy-950 text-sm sm:text-base">Paket Tersimpan</h3>
+        </div>
+        <button id="closeWishlistBtn" class="p-1.5 rounded-lg text-slate-400 hover:text-navy-950">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="wishlistItemsList" class="p-4 sm:p-5 overflow-y-auto space-y-3 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 transform translate-y-20 opacity-0 pointer-events-none transition-all duration-300 bg-navy-950 text-white px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-2xl shadow-xl flex items-center gap-2.5 sm:gap-3 text-xs font-medium border border-navy-800">
+    <i data-lucide="check-circle" class="w-4 h-4 text-amber-400 flex-shrink-0"></i>
+    <span id="toastMessage">Berhasil ditambahkan</span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-300 border-t border-navy-800 mt-16 sm:mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <div class="space-y-3">
+          <div class="flex items-center gap-2">
+            <div class="w-8 h-8 rounded-xl bg-amber-400 text-navy-950 flex items-center justify-center font-black">
+              <i data-lucide="gem" class="w-4 h-4"></i>
+            </div>
+            <span class="text-lg font-black text-white">BUDZZZ <span class="text-amber-400">STORE</span></span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Layanan Top Up Diamond Mobile Legends & Weekly Diamond Pass resmi, proses cepat, aman, dan terpercaya.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">Kategori Layanan</h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><a href="#productSection" onclick="selectCategory('wdp')" class="hover:text-white transition">Weekly Diamond Pass (WDP)</a></li>
+            <li><a href="#productSection" onclick="selectCategory('small')" class="hover:text-white transition">Diamond Eceran (5 - 296 DM)</a></li>
+            <li><a href="#productSection" onclick="selectCategory('medium')" class="hover:text-white transition">Diamond Menengah (301 - 966 DM)</a></li>
+            <li><a href="#productSection" onclick="selectCategory('large')" class="hover:text-white transition">Diamond Sultan (1045 - 4830 DM)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">Bantuan & Kontak</h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><a href="https://wa.me/6285129880928" target="_blank" class="hover:text-emerald-400 transition flex items-center gap-1.5"><i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp: 0851-2988-0928</a></li>
+            <li><span>Jam Operasional: 24 Jam Nonstop</span></li>
+            <li><span>Garansi Diamond Masuk 100% Legal</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">Metode Pembayaran</h4>
+          <p class="text-xs text-slate-400 mb-3">Pembayaran instan via QRIS mendukung semua bank & e-wallet.</p>
+          <div class="flex flex-wrap gap-2 text-[10px] font-mono font-bold text-navy-950">
+            <span class="px-2.5 py-1 bg-white rounded">QRIS</span>
+            <span class="px-2.5 py-1 bg-white rounded">GOPAY</span>
+            <span class="px-2.5 py-1 bg-white rounded">DANA</span>
+            <span class="px-2.5 py-1 bg-white rounded">OVO</span>
+            <span class="px-2.5 py-1 bg-white rounded">BCA</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-10 sm:mt-12 pt-6 border-t border-navy-900 text-center text-[11px] sm:text-xs text-slate-500">
+        &copy; 2026 BUDZZZ STORE. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // URL Web App Google Apps Script
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxgVTPJnVhhamSkTIH0ymmykegZoORDNw0a5OVDKpTs3h6XvMibs1kgUy_kgbcEHBtMuA/exec";
+
+    // Katalog Lengkap Diamond & WDP (Modal + 5% dibulatkan, khusus WDP dikurangi Rp1.000)
+    const PRODUCTS = [
+      // WEEKLY DIAMOND PASS
+      { id: 101, title: "Weekly Diamond Pass (1x)", detail: "220 Diamond Total + Starlight Score", category: "wdp", categoryName: "Weekly Pass", price: 30500, badge: "PROMO WDP", popular: true, soldCount: 980 },
+      { id: 102, title: "Weekly Diamond Pass (2x)", detail: "440 Diamond Total + 2x Klaim Mingguan", category: "wdp", categoryName: "Weekly Pass", price: 64100, badge: "HEMAT", popular: true, soldCount: 640 },
+      { id: 103, title: "Weekly Diamond Pass (3x)", detail: "660 Diamond Total + 3x Klaim Mingguan", category: "wdp", categoryName: "Weekly Pass", price: 96700, badge: "BEST VALUE", popular: true, soldCount: 510 },
+
+      // DIAMOND KECIL (5 - 296)
+      { id: 1, title: "5 Diamonds", detail: "5 + 0 Bonus", category: "small", categoryName: "Diamond", price: 1700, badge: "INSTAN", popular: false, soldCount: 410 },
+      { id: 2, title: "10 Diamonds", detail: "9 + 1 Bonus", category: "small", categoryName: "Diamond", price: 3600, badge: "INSTAN", popular: false, soldCount: 380 },
+      { id: 3, title: "12 Diamonds", detail: "11 + 1 Bonus", category: "small", categoryName: "Diamond", price: 4000, badge: "INSTAN", popular: false, soldCount: 450 },
+      { id: 4, title: "19 Diamonds", detail: "17 + 2 Bonus", category: "small", categoryName: "Diamond", price: 6500, badge: "INSTAN", popular: false, soldCount: 320 },
+      { id: 5, title: "28 Diamonds", detail: "25 + 3 Bonus", category: "small", categoryName: "Diamond", price: 9600, badge: "INSTAN", popular: false, soldCount: 390 },
+      { id: 6, title: "44 Diamonds", detail: "40 + 4 Bonus", category: "small", categoryName: "Diamond", price: 14200, badge: "INSTAN", popular: false, soldCount: 410 },
+      { id: 7, title: "54 Diamonds", detail: "50 + 4 Bonus", category: "small", categoryName: "Diamond", price: 16900, badge: "INSTAN", popular: false, soldCount: 350 },
+      { id: 8, title: "59 Diamonds", detail: "53 + 6 Bonus", category: "small", categoryName: "Diamond", price: 18100, badge: "POPULER", popular: true, soldCount: 720 },
+      { id: 9, title: "71 Diamonds", detail: "64 + 7 Bonus", category: "small", categoryName: "Diamond", price: 23100, badge: "INSTAN", popular: false, soldCount: 290 },
+      { id: 10, title: "74 Diamonds", detail: "67 + 7 Bonus", category: "small", categoryName: "Diamond", price: 24100, badge: "INSTAN", popular: false, soldCount: 310 },
+      { id: 11, title: "85 Diamonds", detail: "77 + 8 Bonus", category: "small", categoryName: "Diamond", price: 27300, badge: "TERLARIS", popular: true, soldCount: 890 },
+      { id: 12, title: "88 Diamonds", detail: "80 + 8 Bonus", category: "small", categoryName: "Diamond", price: 28300, badge: "INSTAN", popular: false, soldCount: 430 },
+      { id: 13, title: "110 Diamonds", detail: "100 + 10 Bonus", category: "small", categoryName: "Diamond", price: 34400, badge: "EVENT", popular: true, soldCount: 680 },
+      { id: 14, title: "113 Diamonds", detail: "102 + 11 Bonus", category: "small", categoryName: "Diamond", price: 36600, badge: "INSTAN", popular: false, soldCount: 340 },
+      { id: 15, title: "128 Diamonds", detail: "117 + 11 Bonus", category: "small", categoryName: "Diamond", price: 44300, badge: "INSTAN", popular: false, soldCount: 280 },
+      { id: 16, title: "148 Diamonds", detail: "134 + 14 Bonus", category: "small", categoryName: "Diamond", price: 50800, badge: "INSTAN", popular: false, soldCount: 310 },
+      { id: 17, title: "170 Diamonds", detail: "154 + 16 Bonus", category: "small", categoryName: "Diamond", price: 54200, badge: "POPULER", popular: true, soldCount: 610 },
+      { id: 18, title: "176 Diamonds", detail: "160 + 16 Bonus", category: "small", categoryName: "Diamond", price: 60600, badge: "INSTAN", popular: false, soldCount: 270 },
+      { id: 19, title: "184 Diamonds", detail: "167 + 17 Bonus", category: "small", categoryName: "Diamond", price: 64400, badge: "INSTAN", popular: false, soldCount: 250 },
+      { id: 20, title: "222 Diamonds", detail: "200 + 22 Bonus", category: "small", categoryName: "Diamond", price: 77600, badge: "INSTAN", popular: false, soldCount: 330 },
+      { id: 21, title: "240 Diamonds", detail: "217 + 23 Bonus", category: "small", categoryName: "Diamond", price: 76700, badge: "HEMAT", popular: true, soldCount: 540 },
+      { id: 22, title: "258 Diamonds", detail: "233 + 25 Bonus", category: "small", categoryName: "Diamond", price: 90100, badge: "INSTAN", popular: false, soldCount: 390 },
+      { id: 23, title: "277 Diamonds", detail: "250 + 27 Bonus", category: "small", categoryName: "Diamond", price: 89700, badge: "EVENT 250", popular: true, soldCount: 770 },
+      { id: 24, title: "284 Diamonds", detail: "257 + 27 Bonus", category: "small", categoryName: "Diamond", price: 90800, badge: "INSTAN", popular: false, soldCount: 410 },
+      { id: 25, title: "296 Diamonds", detail: "256 + 40 Bonus", category: "small", categoryName: "Diamond", price: 94400, badge: "BONUS BESAR", popular: true, soldCount: 690 },
+
+      // DIAMOND MENENGAH (301 - 966)
+      { id: 26, title: "301 Diamonds", detail: "261 + 40 Bonus", category: "medium", categoryName: "Diamond", price: 97300, badge: "STARLIGHT", popular: true, soldCount: 620 },
+      { id: 27, title: "305 Diamonds", detail: "276 + 29 Bonus", category: "medium", categoryName: "Diamond", price: 105300, badge: "INSTAN", popular: false, soldCount: 280 },
+      { id: 28, title: "333 Diamonds", detail: "302 + 31 Bonus", category: "medium", categoryName: "Diamond", price: 108700, badge: "INSTAN", popular: false, soldCount: 260 },
+      { id: 29, title: "346 Diamonds", detail: "314 + 32 Bonus", category: "medium", categoryName: "Diamond", price: 113300, badge: "INSTAN", popular: false, soldCount: 290 },
+      { id: 30, title: "356 Diamonds", detail: "322 + 34 Bonus", category: "medium", categoryName: "Diamond", price: 116800, badge: "INSTAN", popular: false, soldCount: 240 },
+      { id: 31, title: "370 Diamonds", detail: "333 + 37 Bonus", category: "medium", categoryName: "Diamond", price: 118500, badge: "INSTAN", popular: false, soldCount: 310 },
+      { id: 32, title: "384 Diamonds", detail: "346 + 38 Bonus", category: "medium", categoryName: "Diamond", price: 122500, badge: "INSTAN", popular: false, soldCount: 270 },
+      { id: 33, title: "408 Diamonds", detail: "367 + 41 Bonus", category: "medium", categoryName: "Diamond", price: 129600, badge: "POPULER", popular: true, soldCount: 480 },
+      { id: 34, title: "424 Diamonds", detail: "383 + 41 Bonus", category: "medium", categoryName: "Diamond", price: 136300, badge: "INSTAN", popular: false, soldCount: 220 },
+      { id: 35, title: "452 Diamonds", detail: "407 + 45 Bonus", category: "medium", categoryName: "Diamond", price: 145700, badge: "INSTAN", popular: false, soldCount: 230 },
+      { id: 36, title: "518 Diamonds", detail: "467 + 51 Bonus", category: "medium", categoryName: "Diamond", price: 177600, badge: "INSTAN", popular: false, soldCount: 210 },
+      { id: 37, title: "568 Diamonds", detail: "503 + 65 Bonus", category: "medium", categoryName: "Diamond", price: 178800, badge: "EVENT 500", popular: true, soldCount: 530 },
+      { id: 38, title: "601 Diamonds", detail: "533 + 68 Bonus", category: "medium", categoryName: "Diamond", price: 190000, badge: "INSTAN", popular: false, soldCount: 290 },
+      { id: 39, title: "642 Diamonds", detail: "570 + 72 Bonus", category: "medium", categoryName: "Diamond", price: 216200, badge: "INSTAN", popular: false, soldCount: 190 },
+      { id: 40, title: "716 Diamonds", detail: "637 + 79 Bonus", category: "medium", categoryName: "Diamond", price: 241200, badge: "INSTAN", popular: false, soldCount: 210 },
+      { id: 41, title: "758 Diamonds", detail: "675 + 83 Bonus", category: "medium", categoryName: "Diamond", price: 256300, badge: "INSTAN", popular: false, soldCount: 200 },
+      { id: 42, title: "790 Diamonds", detail: "703 + 87 Bonus", category: "medium", categoryName: "Diamond", price: 268100, badge: "INSTAN", popular: false, soldCount: 180 },
+      { id: 43, title: "845 Diamonds", detail: "753 + 92 Bonus", category: "medium", categoryName: "Diamond", price: 286200, badge: "INSTAN", popular: false, soldCount: 220 },
+      { id: 44, title: "875 Diamonds", detail: "774 + 101 Bonus", category: "medium", categoryName: "Diamond", price: 293000, badge: "EPIC SKIN", popular: true, soldCount: 490 },
+      { id: 45, title: "938 Diamonds", detail: "836 + 102 Bonus", category: "medium", categoryName: "Diamond", price: 314600, badge: "INSTAN", popular: false, soldCount: 170 },
+      { id: 46, title: "966 Diamonds", detail: "862 + 104 Bonus", category: "medium", categoryName: "Diamond", price: 324800, badge: "INSTAN", popular: false, soldCount: 185 },
+
+      // DIAMOND BESAR / SULTAN (1045 - 4830)
+      { id: 47, title: "1045 Diamonds", detail: "928 + 117 Bonus", category: "large", categoryName: "Diamond Sultan", price: 327000, badge: "BEST VALUE", popular: true, soldCount: 440 },
+      { id: 48, title: "1136 Diamonds", detail: "1006 + 130 Bonus", category: "large", categoryName: "Diamond Sultan", price: 380900, badge: "EVENT 1000", popular: true, soldCount: 360 },
+      { id: 49, title: "1159 Diamonds", detail: "1028 + 131 Bonus", category: "large", categoryName: "Diamond Sultan", price: 390300, badge: "INSTAN", popular: false, soldCount: 190 },
+      { id: 50, title: "1443 Diamonds", detail: "1277 + 166 Bonus", category: "large", categoryName: "Diamond Sultan", price: 483500, badge: "INSTAN", popular: false, soldCount: 160 },
+      { id: 51, title: "1506 Diamonds", detail: "1339 + 167 Bonus", category: "large", categoryName: "Diamond Sultan", price: 505000, badge: "INSTAN", popular: false, soldCount: 150 },
+      { id: 52, title: "1704 Diamonds", detail: "1509 + 195 Bonus", category: "large", categoryName: "Diamond Sultan", price: 571300, badge: "INSTAN", popular: false, soldCount: 140 },
+      { id: 53, title: "2010 Diamonds", detail: "1708 + 302 Bonus", category: "large", categoryName: "Diamond Sultan", price: 588800, badge: "SUPER HEMAT", popular: true, soldCount: 390 },
+      { id: 54, title: "2232 Diamonds", detail: "1908 + 324 Bonus", category: "large", categoryName: "Diamond Sultan", price: 723600, badge: "INSTAN", popular: false, soldCount: 130 },
+      { id: 55, title: "2380 Diamonds", detail: "2041 + 339 Bonus", category: "large", categoryName: "Diamond Sultan", price: 768700, badge: "INSTAN", popular: false, soldCount: 125 },
+      { id: 56, title: "2578 Diamonds", detail: "2211 + 367 Bonus", category: "large", categoryName: "Diamond Sultan", price: 836400, badge: "INSTAN", popular: false, soldCount: 115 },
+      { id: 57, title: "2625 Diamonds", detail: "2253 + 372 Bonus", category: "large", categoryName: "Diamond Sultan", price: 852300, badge: "INSTAN", popular: false, soldCount: 110 },
+      { id: 58, title: "3453 Diamonds", detail: "2985 + 468 Bonus", category: "large", categoryName: "Diamond Sultan", price: 1129400, badge: "SULTAN", popular: false, soldCount: 95 },
+      { id: 59, title: "3738 Diamonds", detail: "3247 + 491 Bonus", category: "large", categoryName: "Diamond Sultan", price: 1225500, badge: "SULTAN", popular: false, soldCount: 88 },
+      { id: 60, title: "4020 Diamonds", detail: "3416 + 604 Bonus", category: "large", categoryName: "Diamond Sultan", price: 1291900, badge: "SULTAN", popular: false, soldCount: 82 },
+      { id: 61, title: "4588 Diamonds", detail: "3919 + 669 Bonus", category: "large", categoryName: "Diamond Sultan", price: 1295000, badge: "BEST DEAL", popular: true, soldCount: 145 },
+      { id: 62, title: "4830 Diamonds", detail: "4003 + 827 Bonus", category: "large", categoryName: "Diamond Sultan", price: 1393900, badge: "MAX PACK", popular: true, soldCount: 160 }
+    ];
+
+    const CATEGORIES = [
+      { id: "all", label: "Semua Paket", icon: "layout-grid" },
+      { id: "wdp", label: "Weekly Diamond Pass", icon: "crown" },
+      { id: "small", label: "5 - 296 Diamonds", icon: "gem" },
+      { id: "medium", label: "301 - 966 Diamonds", icon: "sparkles" },
+      { id: "large", label: "1045 - 4830 Diamonds", icon: "trophy" }
+    ];
+
+    let currentCategory = "all";
+    let searchQuery = "";
+    let priceFilterValue = "all";
+    let popularOnlyFilter = false;
+    let sortBy = "default";
+
+    let cart = [];
+    let wishlist = [];
+
+    let pendingOrderData = null;
+    let hasUploadedProof = false;
+    let uploadedFileName = "";
+    let uploadedBase64 = "";
+    let uploadedFileType = "image/jpeg";
+
+    let currentSceneIndex = 0;
+    const sceneTitles = [
+      "1. PROMO WEEKLY DIAMOND PASS",
+      "2. CARA TOP UP DI BUDZZZ STORE",
+      "3. LAYANAN RESMI 24 JAM"
+    ];
+    let sceneTimer = null;
+
+    function formatRupiah(num) {
+      return "Rp" + num.toLocaleString("id-ID");
+    }
+
+    function init() {
+      renderCategoryTabs();
+      renderProducts();
+      setupEventListeners();
+      updateCartBadge();
+      updateWishlistBadge();
+      startSceneRotation();
+      setupProofUploadHandler();
+      lucide.createIcons();
+    }
+
+    function setupProofUploadHandler() {
+      const fileInput = document.getElementById("transferProofInput");
+      const previewContainer = document.getElementById("uploadPreviewContainer");
+      const previewImg = document.getElementById("uploadPreviewImg");
+      const fileNameLabel = document.getElementById("uploadFileName");
+      const promptBox = document.getElementById("uploadPrompt");
+      const errorText = document.getElementById("proofErrorText");
+
+      fileInput.addEventListener("change", (e) => {
+        const file = e.target.files[0];
+        if (file) {
+          uploadedFileName = file.name;
+          uploadedFileType = "image/jpeg";
+
+          const reader = new FileReader();
+          reader.onload = function(evt) {
+            const img = new Image();
+            img.onload = function() {
+              const maxDim = 600;
+              let width = img.width;
+              let height = img.height;
+
+              if (width > maxDim || height > maxDim) {
+                if (width > height) {
+                  height = Math.round((height * maxDim) / width);
+                  width = maxDim;
+                } else {
+                  width = Math.round((width * maxDim) / height);
+                  height = maxDim;
+                }
+              }
+
+              const canvas = document.createElement("canvas");
+              canvas.width = width;
+              canvas.height = height;
+              const ctx = canvas.getContext("2d");
+              ctx.drawImage(img, 0, 0, width, height);
+
+              const compressed = canvas.toDataURL("image/jpeg", 0.65);
+              previewImg.src = compressed;
+              fileNameLabel.innerText = file.name;
+              promptBox.classList.add("hidden");
+              previewContainer.classList.remove("hidden");
+              errorText.classList.add("hidden");
+
+              uploadedBase64 = compressed.split(",")[1];
+              hasUploadedProof = true;
+            };
+            img.src = evt.target.result;
+          };
+          reader.readAsDataURL(file);
+        }
+      });
+    }
+
+    function updateSceneDisplay() {
+      for (let i = 0; i < 3; i++) {
+        const el = document.getElementById(`scene-${i}`);
+        const dot = document.getElementById(`dot-${i}`);
+        if (i === currentSceneIndex) {
+          el.classList.remove("hidden", "opacity-0");
+          el.classList.add("opacity-100");
+          dot.className = "w-2.5 h-2.5 rounded-full bg-amber-400 transition-all";
+        } else {
+          el.classList.add("hidden", "opacity-0");
+          el.classList.remove("opacity-100");
+          dot.className = "w-2.5 h-2.5 rounded-full bg-navy-700 hover:bg-slate-400 transition-all";
+        }
+      }
+      document.getElementById("sceneTitle").innerText = sceneTitles[currentSceneIndex];
+      lucide.createIcons();
+    }
+
+    function goToScene(index) {
+      currentSceneIndex = index;
+      updateSceneDisplay();
+      restartSceneTimer();
+    }
+
+    function nextScene() {
+      currentSceneIndex = (currentSceneIndex + 1) % 3;
+      updateSceneDisplay();
+      restartSceneTimer();
+    }
+
+    function prevScene() {
+      currentSceneIndex = (currentSceneIndex - 1 + 3) % 3;
+      updateSceneDisplay();
+      restartSceneTimer();
+    }
+
+    function startSceneRotation() {
+      sceneTimer = setInterval(() => {
+        currentSceneIndex = (currentSceneIndex + 1) % 3;
+        updateSceneDisplay();
+      }, 4500);
+    }
+
+    function restartSceneTimer() {
+      clearInterval(sceneTimer);
+      startSceneRotation();
+    }
+
+    function renderCategoryTabs() {
+      const container = document.getElementById("categoryTabs");
+      container.innerHTML = CATEGORIES.map(cat => {
+        const isActive = currentCategory === cat.id;
+        const activeClass = isActive 
+          ? "bg-navy-950 text-amber-400 shadow-md font-bold border border-navy-950" 
+          : "bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 font-semibold";
+        
+        return `
+          <button onclick="selectCategory('${cat.id}')" class="px-3.5 sm:px-4 py-2 rounded-full text-xs whitespace-nowrap transition flex items-center gap-1.5 flex-shrink-0 ${activeClass}">
+            <i data-lucide="${cat.icon}" class="w-3.5 h-3.5"></i>
+            <span>${cat.label}</span>
+          </button>
+        `;
+      }).join("");
+      lucide.createIcons();
+    }
+
+    function selectCategory(catId) {
+      currentCategory = catId;
+      renderCategoryTabs();
+      renderProducts();
+    }
+
+    function getFilteredProducts() {
+      return PRODUCTS.filter(item => {
+        if (currentCategory !== "all" && item.category !== currentCategory) return false;
+        
+        if (searchQuery.trim() !== "") {
+          const q = searchQuery.toLowerCase();
+          const matchTitle = item.title.toLowerCase().includes(q);
+          const matchDetail = item.detail.toLowerCase().includes(q);
+          if (!matchTitle && !matchDetail) return false;
+        }
+
+        if (priceFilterValue === "under50" && item.price >= 50000) return false;
+        if (priceFilterValue === "50to200" && (item.price < 50000 || item.price > 200000)) return false;
+        if (priceFilterValue === "200to500" && (item.price < 200000 || item.price > 500000)) return false;
+        if (priceFilterValue === "above500" && item.price <= 500000) return false;
+
+        if (popularOnlyFilter && !item.popular) return false;
+
+        return true;
+      }).sort((a, b) => {
+        if (sortBy === "price-asc") return a.price - b.price;
+        if (sortBy === "price-desc") return b.price - a.price;
+        if (sortBy === "popular") return b.soldCount - a.soldCount;
+        return 0;
+      });
+    }
+
+    function renderProducts() {
+      const filtered = getFilteredProducts();
+      const grid = document.getElementById("productGrid");
+      const emptyState = document.getElementById("emptyState");
+      const countLabel = document.getElementById("productCount");
+
+      countLabel.innerText = `Menampilkan ${filtered.length} paket`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      grid.innerHTML = filtered.map(item => {
+        const isWishlisted = wishlist.includes(item.id);
+        const isWdp = item.category === "wdp";
+        const iconName = isWdp ? "crown" : "gem";
+        const iconColor = isWdp ? "text-amber-400" : "text-sky-400";
+
+        return `
+          <div class="group bg-white rounded-2xl border ${isWdp ? 'border-amber-300 ring-1 ring-amber-200/60' : 'border-slate-200'} shadow-sm hover:shadow-xl hover:border-navy-400 transition-all duration-200 flex flex-col justify-between overflow-hidden transform hover:-translate-y-1">
+            <div class="p-3.5 sm:p-4 bg-gradient-to-br from-navy-950 via-navy-900 to-slate-900 text-white relative">
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2 py-0.5 rounded-full text-[9px] font-extrabold uppercase ${isWdp ? 'bg-amber-400 text-navy-950' : 'bg-sky-500/20 text-sky-300 border border-sky-500/30'} tracking-wider">
+                  ${item.badge}
+                </span>
+                <button onclick="toggleWishlist(event, ${item.id})" class="text-slate-400 hover:text-rose-400 transition">
+                  <i data-lucide="heart" class="w-4 h-4 ${isWishlisted ? 'fill-rose-500 text-rose-500' : ''}"></i>
+                </button>
+              </div>
+
+              <div class="flex items-center gap-2.5 my-1">
+                <div class="w-10 h-10 rounded-xl bg-navy-950/90 border border-navy-700 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition">
+                  <i data-lucide="${iconName}" class="w-5 h-5 ${iconColor}"></i>
+                </div>
+                <div class="min-w-0">
+                  <h3 class="font-extrabold text-white text-xs sm:text-sm leading-tight truncate">
+                    ${item.title}
+                  </h3>
+                  <p class="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 truncate">
+                    ${item.detail}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-3.5 sm:p-4 bg-white flex items-center justify-between gap-2">
+              <div>
+                <span class="text-[10px] text-slate-400 block leading-none">Harga</span>
+                <p class="text-sm sm:text-base font-black text-navy-950 mt-1">${formatRupiah(item.price)}</p>
+              </div>
+
+              <button onclick="buyNowDirect(${item.id})" class="px-3 py-2 rounded-xl bg-navy-950 hover:bg-amber-400 text-white hover:text-navy-950 text-xs font-extrabold transition transform active:scale-95 shadow-sm flex items-center gap-1" title="Beli Sekarang">
+                <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+                <span>Beli</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      lucide.createIcons();
+    }
+
+    // Beli langsung ke keranjang atau tambah item
+    function buyNowDirect(id) {
+      const item = PRODUCTS.find(p => p.id === id);
+      if (!item) return;
+      addToCart(item, 1);
+      openCartDrawer();
+    }
+
+    function addToCart(product, qty = 1) {
+      const existing = cart.find(i => i.id === product.id);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({
+          id: product.id,
+          title: product.title,
+          detail: product.detail,
+          price: product.price,
+          category: product.category,
+          qty: qty
+        });
+      }
+
+      showToast(`"${product.title}" masuk keranjang`);
+      updateCartBadge();
+      renderCartDrawer();
+    }
+
+    function updateCartBadge() {
+      const total = cart.reduce((sum, i) => sum + i.qty, 0);
+      document.getElementById("cartBadge").innerText = total;
+      document.getElementById("drawerCartCount").innerText = `${total} paket dipilih`;
+    }
+
+    function updateCartItemQty(id, delta) {
+      const idx = cart.findIndex(i => i.id === id);
+      if (idx > -1) {
+        cart[idx].qty += delta;
+        if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      }
+      updateCartBadge();
+      renderCartDrawer();
+    }
+
+    function removeCartItem(id) {
+      cart = cart.filter(i => i.id !== id);
+      updateCartBadge();
+      renderCartDrawer();
+    }
+
+    function renderCartDrawer() {
+      const list = document.getElementById("cartItemsList");
+      const checkoutBtn = document.getElementById("checkoutBtn");
+
+      if (cart.length === 0) {
+        list.innerHTML = `
+          <div class="py-16 text-center">
+            <div class="w-14 h-14 bg-slate-100 rounded-2xl mx-auto flex items-center justify-center text-slate-400 mb-3 border border-slate-200">
+              <i data-lucide="gem" class="w-7 h-7"></i>
+            </div>
+            <p class="text-sm font-bold text-navy-950">Keranjang Masih Kosong</p>
+            <p class="text-xs text-slate-400 mt-1">Pilih paket Diamond atau WDP terlebih dahulu.</p>
+          </div>
+        `;
+        checkoutBtn.disabled = true;
+        calculateTotal();
+        lucide.createIcons();
+        return;
+      }
+
+      checkoutBtn.disabled = false;
+      list.innerHTML = cart.map(item => `
+        <div class="flex items-center gap-3 p-3 bg-slate-50 border border-slate-200 rounded-2xl">
+          <div class="w-11 h-11 rounded-xl bg-navy-950 text-sky-400 flex-shrink-0 flex items-center justify-center">
+            <i data-lucide="${item.category === 'wdp' ? 'crown' : 'gem'}" class="w-5 h-5 ${item.category === 'wdp' ? 'text-amber-400' : 'text-sky-400'}"></i>
+          </div>
+          
+          <div class="flex-1 min-w-0">
+            <h4 class="text-xs font-bold text-navy-950 truncate">${item.title}</h4>
+            <span class="text-[10px] text-slate-500 block">${item.detail}</span>
+            <p class="text-xs font-black text-navy-950 mt-1">${formatRupiah(item.price)}</p>
+          </div>
+
+          <div class="flex flex-col items-end gap-1.5">
+            <button onclick="removeCartItem(${item.id})" class="text-slate-400 hover:text-rose-600 transition p-1">
+              <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+            </button>
+            <div class="flex items-center border border-slate-300 rounded-lg bg-white overflow-hidden">
+              <button onclick="updateCartItemQty(${item.id}, -1)" class="px-2 py-0.5 hover:bg-slate-100 text-xs font-bold">-</button>
+              <span class="px-2 py-0.5 text-xs font-bold">${item.qty}</span>
+              <button onclick="updateCartItemQty(${item.id}, 1)" class="px-2 py-0.5 hover:bg-slate-100 text-xs font-bold">+</button>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      calculateTotal();
+      lucide.createIcons();
+    }
+
+    function calculateTotal() {
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      document.getElementById("summarySubtotal").innerText = formatRupiah(subtotal);
+      document.getElementById("summaryGrandTotal").innerText = formatRupiah(subtotal);
+      return { subtotal, grandTotal: subtotal };
+    }
+
+    function toggleWishlist(e, id) {
+      e.stopPropagation();
+      const idx = wishlist.indexOf(id);
+      if (idx > -1) {
+        wishlist.splice(idx, 1);
+        showToast("Dihapus dari favorit");
+      } else {
+        wishlist.push(id);
+        showToast("Disimpan ke favorit");
+      }
+      updateWishlistBadge();
+      renderProducts();
+      renderWishlistModal();
+    }
+
+    function updateWishlistBadge() {
+      const badge = document.getElementById("wishlistBadge");
+      if (wishlist.length > 0) {
+        badge.classList.remove("hidden");
+        badge.innerText = wishlist.length;
+      } else {
+        badge.classList.add("hidden");
+      }
+    }
+
+    function renderWishlistModal() {
+      const list = document.getElementById("wishlistItemsList");
+      if (wishlist.length === 0) {
+        list.innerHTML = `
+          <div class="py-12 text-center text-slate-400">
+            <i data-lucide="heart-off" class="w-10 h-10 mx-auto mb-2 text-slate-300"></i>
+            <p class="text-xs font-bold text-navy-950">Belum ada paket favorit yang disimpan</p>
+          </div>
+        `;
+        lucide.createIcons();
+        return;
+      }
+
+      const items = PRODUCTS.filter(p => wishlist.includes(p.id));
+      list.innerHTML = items.map(item => `
+        <div class="flex items-center justify-between p-3 border border-slate-200 rounded-2xl bg-slate-50">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-navy-950 text-sky-400 flex items-center justify-center">
+              <i data-lucide="${item.category === 'wdp' ? 'crown' : 'gem'}" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h4 class="text-xs font-bold text-navy-950">${item.title}</h4>
+              <p class="text-xs font-extrabold text-navy-950">${formatRupiah(item.price)}</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="buyNowDirect(${item.id}); document.getElementById('wishlistModalBackdrop').classList.add('hidden')" class="px-3 py-1.5 bg-navy-950 text-white rounded-xl text-xs font-bold hover:bg-navy-900 transition">
+              Beli
+            </button>
+            <button onclick="toggleWishlist(event, ${item.id})" class="p-1.5 text-rose-600 hover:bg-rose-50 rounded-lg">
+              <i data-lucide="trash-2" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      `).join("");
+      lucide.createIcons();
+    }
+
+    function openCartDrawer() {
+      const drawer = document.getElementById("cartDrawer");
+      const backdrop = document.getElementById("cartDrawerBackdrop");
+      backdrop.classList.remove("pointer-events-none", "opacity-0");
+      backdrop.classList.add("opacity-100");
+      drawer.classList.remove("translate-x-full");
+      renderCartDrawer();
+    }
+
+    function closeCartDrawer() {
+      const drawer = document.getElementById("cartDrawer");
+      const backdrop = document.getElementById("cartDrawerBackdrop");
+      backdrop.classList.remove("opacity-100");
+      backdrop.classList.add("opacity-0", "pointer-events-none");
+      drawer.classList.add("translate-x-full");
+    }
+
+    function openCheckoutModal() {
+      closeCartDrawer();
+      const totals = calculateTotal();
+      document.getElementById("coSubtotal").innerText = formatRupiah(totals.subtotal);
+      document.getElementById("coGrandTotal").innerText = formatRupiah(totals.grandTotal);
+      document.getElementById("checkoutModal").classList.remove("hidden");
+    }
+
+    function closeCheckoutModal() {
+      document.getElementById("checkoutModal").classList.add("hidden");
+    }
+
+    function goToQrisPayment() {
+      const userId = document.getElementById("mlUserId").value.trim();
+      const zoneId = document.getElementById("mlZoneId").value.trim();
+      const nickname = document.getElementById("mlNickname").value.trim() || "-";
+      const phone = document.getElementById("custPhone").value.trim();
+
+      if (!userId || !zoneId) {
+        showToast("Harap isi User ID dan Server/Zone ID MLBB!");
+        return;
+      }
+      if (!phone) {
+        showToast("Harap isi nomor WhatsApp aktif Anda!");
+        return;
+      }
+
+      const totals = calculateTotal();
+      const orderId = "#BDZ-" + Math.floor(1000 + Math.random() * 9000);
+      const itemsDetail = cart.map(i => `${i.title} x${i.qty}`).join(", ");
+      const mlAccountFull = `${userId} (${zoneId}) - Nick: ${nickname}`;
+
+      pendingOrderData = {
+        orderId: orderId,
+        userId: userId,
+        zoneId: zoneId,
+        nickname: nickname,
+        mlAccountFull: mlAccountFull,
+        phone: phone,
+        itemsDetail: itemsDetail,
+        total: totals.grandTotal
+      };
+
+      document.getElementById("qrisTotalAmount").innerText = formatRupiah(totals.grandTotal);
+      document.getElementById("qrisOrderCode").innerText = `Invoice: ${orderId} • ID: ${userId} (${zoneId})`;
+
+      document.getElementById("transferProofInput").value = "";
+      document.getElementById("uploadPrompt").classList.remove("hidden");
+      document.getElementById("uploadPreviewContainer").classList.add("hidden");
+      document.getElementById("proofErrorText").classList.add("hidden");
+      hasUploadedProof = false;
+      uploadedBase64 = "";
+
+      closeCheckoutModal();
+      document.getElementById("qrisPaymentModal").classList.remove("hidden");
+      lucide.createIcons();
+    }
+
+    function closeQrisModal() {
+      document.getElementById("qrisPaymentModal").classList.add("hidden");
+    }
+
+    function submitQrisProof() {
+      if (!hasUploadedProof || !uploadedBase64) {
+        document.getElementById("proofErrorText").classList.remove("hidden");
+        showToast("Harap unggah foto bukti transfer QRIS!");
+        return;
+      }
+
+      if (!pendingOrderData) return;
+
+      closeQrisModal();
+      runDatabaseLoadingAndSave();
+    }
+
+    function runDatabaseLoadingAndSave() {
+      const loadingModal = document.getElementById("loadingModal");
+      const circle = document.getElementById("progressCircle");
+      const progressText = document.getElementById("progressText");
+      const circumference = 263.89;
+
+      loadingModal.classList.remove("hidden");
+
+      let progress = 0;
+      let syncFinished = false;
+
+      const payload = {
+        invoice: pendingOrderData.orderId,
+        name: pendingOrderData.mlAccountFull,
+        phone: pendingOrderData.phone,
+        receptionMethod: "Top Up MLBB (Via ID)",
+        receptionDetail: `ID: ${pendingOrderData.userId} | Zone: ${pendingOrderData.zoneId} | Nick: ${pendingOrderData.nickname}`,
+        total: formatRupiah(pendingOrderData.total),
+        items: pendingOrderData.itemsDetail,
+        fileName: uploadedFileName || "bukti-qris-mlbb.jpg",
+        fileType: uploadedFileType || "image/jpeg",
+        fileBase64: uploadedBase64
+      };
+
+      if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL.startsWith("http")) {
+        fetch(GOOGLE_SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        }).then(() => {
+          syncFinished = true;
+        }).catch(() => {
+          syncFinished = true;
+        });
+      } else {
+        setTimeout(() => { syncFinished = true; }, 1200);
+      }
+
+      const interval = setInterval(() => {
+        if (progress < 90) {
+          progress += 3;
+        } else if (progress < 99 && syncFinished) {
+          progress += 3;
+        } else if (syncFinished) {
+          progress = 100;
+        }
+
+        const offset = circumference - (progress / 100) * circumference;
+        circle.style.strokeDashoffset = offset;
+        progressText.innerText = `${progress}%`;
+
+        if (progress >= 100) {
+          clearInterval(interval);
+          setTimeout(() => {
+            loadingModal.classList.add("hidden");
+            showSuccessReceiptModal();
+          }, 300);
+        }
+      }, 30);
+    }
+
+    function showSuccessReceiptModal() {
+      document.getElementById("succOrderId").innerText = pendingOrderData.orderId;
+      document.getElementById("succMlAccount").innerText = `${pendingOrderData.userId} (${pendingOrderData.zoneId})`;
+      document.getElementById("succItems").innerText = pendingOrderData.itemsDetail;
+      document.getElementById("succTotal").innerText = formatRupiah(pendingOrderData.total);
+
+      const adminWaNumber = "6285129880928";
+      const waMessage = 
+        `Halo Admin *BUDZZZ STORE*, saya sudah melakukan pembayaran Top Up MLBB:\n\n` +
+        `*No. Invoice:* ${pendingOrderData.orderId}\n` +
+        `*User ID (Server):* ${pendingOrderData.userId} (${pendingOrderData.zoneId})\n` +
+        `*Nickname:* ${pendingOrderData.nickname}\n` +
+        `*Pesanan:* ${pendingOrderData.itemsDetail}\n` +
+        `*Total Bayar:* ${formatRupiah(pendingOrderData.total)}\n\n` +
+        `Bukti transfer QRIS sudah saya unggah di website. Mohon segera diproses ya min!`;
+
+      document.getElementById("waConfirmBtn").href = `https://wa.me/${adminWaNumber}?text=${encodeURIComponent(waMessage)}`;
+
+      cart = [];
+      updateCartBadge();
+      document.getElementById("successModal").classList.remove("hidden");
+      lucide.createIcons();
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toastMessage").innerText = msg;
+      toast.classList.remove("translate-y-20", "opacity-0", "pointer-events-none");
+      toast.classList.add("translate-y-0", "opacity-100");
+      setTimeout(() => {
+        toast.classList.remove("translate-y-0", "opacity-100");
+        toast.classList.add("translate-y-20", "opacity-0", "pointer-events-none");
+      }, 3000);
+    }
+
+    function resetFilters() {
+      searchQuery = "";
+      currentCategory = "all";
+      priceFilterValue = "all";
+      popularOnlyFilter = false;
+      document.getElementById("searchInput").value = "";
+      document.getElementById("searchInputMobile").value = "";
+      document.getElementById("priceFilter").value = "all";
+      document.getElementById("filterPopularOnly").classList.remove("bg-navy-950", "text-white");
+      renderCategoryTabs();
+      renderProducts();
+    }
+
+    function setupEventListeners() {
+      document.getElementById("cartToggleBtn").addEventListener("click", openCartDrawer);
+      document.getElementById("closeCartBtn").addEventListener("click", closeCartDrawer);
+      document.getElementById("cartDrawerBackdrop").addEventListener("click", closeCartDrawer);
+
+      document.getElementById("wishlistToggleBtn").addEventListener("click", () => {
+        renderWishlistModal();
+        document.getElementById("wishlistModalBackdrop").classList.remove("hidden");
+      });
+      document.getElementById("closeWishlistBtn").addEventListener("click", () => {
+        document.getElementById("wishlistModalBackdrop").classList.add("hidden");
+      });
+      document.getElementById("wishlistModalBackdrop").addEventListener("click", (e) => {
+        if (e.target.id === "wishlistModalBackdrop") {
+          document.getElementById("wishlistModalBackdrop").classList.add("hidden");
+        }
+      });
+
+      const searchDesk = document.getElementById("searchInput");
+      const searchMob = document.getElementById("searchInputMobile");
+      const clearBtn = document.getElementById("clearSearchBtn");
+
+      function doSearch(val) {
+        searchQuery = val;
+        clearBtn.classList.toggle("hidden", val.trim() === "");
+        renderProducts();
+      }
+
+      searchDesk.addEventListener("input", (e) => {
+        searchMob.value = e.target.value;
+        doSearch(e.target.value);
+      });
+      searchMob.addEventListener("input", (e) => {
+        searchDesk.value = e.target.value;
+        doSearch(e.target.value);
+      });
+      clearBtn.addEventListener("click", () => {
+        searchDesk.value = "";
+        searchMob.value = "";
+        doSearch("");
+      });
+
+      document.getElementById("priceFilter").addEventListener("change", (e) => {
+        priceFilterValue = e.target.value;
+        renderProducts();
+      });
+
+      const popBtn = document.getElementById("filterPopularOnly");
+      popBtn.addEventListener("click", () => {
+        popularOnlyFilter = !popularOnlyFilter;
+        popBtn.classList.toggle("bg-navy-950", popularOnlyFilter);
+        popBtn.classList.toggle("text-white", popularOnlyFilter);
+        renderProducts();
+      });
+
+      document.getElementById("sortSelect").addEventListener("change", (e) => {
+        sortBy = e.target.value;
+        renderProducts();
+      });
+
+      document.getElementById("checkoutBtn").addEventListener("click", openCheckoutModal);
+      document.getElementById("closeCheckoutBtn").addEventListener("click", closeCheckoutModal);
+      document.getElementById("confirmOrderBtn").addEventListener("click", goToQrisPayment);
+
+      document.getElementById("closeQrisModalBtn").addEventListener("click", closeQrisModal);
+      document.getElementById("submitQrisProofBtn").addEventListener("click", submitQrisProof);
+
+      document.getElementById("closeSuccessBtn").addEventListener("click", () => {
+        document.getElementById("successModal").classList.add("hidden");
+      });
+    }
+
+    window.addEventListener("DOMContentLoaded", init);
+  </script>
+</body>
+</html>
